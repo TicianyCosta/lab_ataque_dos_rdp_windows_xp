@@ -64,7 +64,7 @@ Depois da troca, o `ping` para o Windows XP retornava **100% de perda de pacotes
 Depois disso, o ping passou a funcionar normalmente (0% de perda).
 
 **📸 Imagem:** `imagens/01_baseline_pre_ataque.jpg`
-![Estado inicial do ambiente](imagens/01_baseline_pre_ataque.jpg)
+![Estado inicial do ambiente](lab-dos-rdp-windows/lab-dos-rdp/imagens/01_baseline_pre_ataque.jpg)
 *Ambiente antes do ataque: Windows XP respondendo normalmente (`ipconfig`), enquanto o módulo correto do Metasploit era localizado no Kali.*
 
 ### 4. Busca e seleção do módulo no Metasploit
