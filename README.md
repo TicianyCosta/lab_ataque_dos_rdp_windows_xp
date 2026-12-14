@@ -87,7 +87,7 @@ msf auxiliary(...) > set rhosts 192.168.56.105
 ```
 
 **📸 Imagem:** `imagens/02_modulo_configurado_rhosts.jpg`
-![Módulo configurado](imagens/02_modulo_configurado_rhosts.jpg)
+![Módulo configurado](lab-dos-rdp-windows/lab-dos-rdp/imagens/02_modulo_configurado_rhosts.jpg)
 *Módulo correto carregado e alvo (`rhosts`) definido como `192.168.56.105`.*
 
 ### 6. Execução do ataque
@@ -105,7 +105,7 @@ O módulo enviou o pacote malformado ao serviço RDP (porta 3389) do alvo:
 ```
 
 **📸 Imagem:** `imagens/03_execucao_dos_rdp.jpg`
-![Execução do ataque](imagens/03_execucao_dos_rdp.jpg)
+![Execução do ataque](lab-dos-rdp-windows/lab-dos-rdp/imagens/03_execucao_dos_rdp.jpg)
 *Momento do envio do pacote malicioso — a tela do Windows XP já começa a ficar preta, indicando que o serviço está travando.*
 
 ### 7. Resultado: serviço indisponível e reinicialização
@@ -121,7 +121,7 @@ Segundos depois, o Metasploit reportou que o host ficou inacessível:
 E, do lado do Windows XP, a VM **reiniciou sozinha**, exibindo a tela de boot do sistema.
 
 **📸 Imagem:** `imagens/04_host_unreachable_reboot.jpg`
-![Host indisponível e reiniciando](imagens/04_host_unreachable_reboot.jpg)
+![Host indisponível e reiniciando](lab-dos-rdp-windows/lab-dos-rdp/imagens/04_host_unreachable_reboot.jpg)
 *O console confirma que o host ficou inacessível (`HostUnreachable`), e a VM alvo aparece na tela de boot — o ataque derrubou a máquina.*
 
 ### 8. Recuperação
@@ -129,7 +129,7 @@ E, do lado do Windows XP, a VM **reiniciou sozinha**, exibindo a tela de boot do
 Após o crash, o Windows XP voltou sozinho, carregando o desktop normalmente.
 
 **📸 Imagem:** `imagens/05_recuperacao_pos_crash.jpg`
-![Recuperação pós-crash](imagens/05_recuperacao_pos_crash.jpg)
+![Recuperação pós-crash](lab-dos-rdp-windows/lab-dos-rdp/imagens/05_recuperacao_pos_crash.jpg)
 *Windows XP voltando ao ar após o reboot causado pelo ataque.*
 
 ---
